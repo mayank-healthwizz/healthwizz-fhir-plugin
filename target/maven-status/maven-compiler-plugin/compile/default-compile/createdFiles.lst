@@ -1,0 +1,3 @@
+com/mayank/plugins/MyExporter.class
+com/mayank/plugins/MyTransformer.class
+com/mayank/plugins/JsonataLikePatientTransformer.class
